@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Campus Drive Students</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+
+    <h1>Campus Drive Students</h1>
+
+    <ul id="studentList">
+        <li>Arun - TCS</li>
+        <li>Meena - Infosys</li>
+        <li>Rahul - Wipro</li>
+    </ul>
+
+    <h3>Add New Student</h3>
+    <input type="text" id="name" placeholder="Student Name">
+    <input type="text" id="company" placeholder="Company Name">
+    <button onclick="addStudent()">Add</button>
+
+    <br><br>
+    <button onclick="loadStudents()">Load More Students (AJAX)</button>
+</div>
+    <script src="script.js"></script>
+</body>
+</html>
